@@ -1,0 +1,5 @@
+backend:
+  build: ./backend
+  container_name: backend
+  ports:
+    - "5001:5000"  # Host 5001 → Container 5000
